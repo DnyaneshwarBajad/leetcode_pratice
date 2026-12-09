@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0130-surrounded-regions) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0064-minimum-path-sum) |
@@ -357,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/2351-first-letter-to-appear-twice) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
