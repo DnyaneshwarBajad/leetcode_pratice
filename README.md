@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3894-traffic-signal-color](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3894-traffic-signal-color) |
 ## Manacher
 |  |
 | ------- |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
