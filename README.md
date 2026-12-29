@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [3884-first-matching-character-from-both-ends](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3884-first-matching-character-from-both-ends](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/3894-traffic-signal-color) |
 ## Manacher
 |  |
