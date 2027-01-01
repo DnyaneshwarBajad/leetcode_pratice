@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -374,4 +375,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0053-maximum-subarray) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/DnyaneshwarBajad/leetcode_pratice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
